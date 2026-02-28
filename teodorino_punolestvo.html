@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teodora | 18</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<!-- Intro ekran -->
+<div id="intro" onclick="enterSite()">
+<h1>✨ TEODORA 18 ✨</h1>
+<p>Klikni za ulazak</p>
+</div>
+
+<!-- Muzika -->
+<iframe id="ytmusic" width="0" height="0"
+src="https://www.youtube.com/embed/vpCH8H0Mr0U?autoplay=1&enablejsapi=1"
+frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+<!-- Zlatne čestice -->
+<canvas id="particles"></canvas>
+
+<!-- Hero -->
+<div class="hero">
+<h1>TEODORA</h1>
+<h2>16.05.2026 • SMEDEREVO</h2>
+</div>
+
+<!-- Lokacija -->
+<div class="section">
+<h2 class="gold">📍 Restoran Dragovic</h2>
+<p>Vodanj kod Smedereva</p>
+<iframe
+src="https://maps.google.com/maps?q=Restoran%20Dragovic%20Vodanj&t=&z=15&ie=UTF8&iwloc=&output=embed"
+width="90%" height="280"></iframe>
+</div>
+
+<!-- Countdown -->
+<div class="section" style="background:#fff0f5;">
+<h2 class="gold">⏳ Odbrojavanje</h2>
+<div class="countdown-box">
+<div class="time-box"><h3 id="days"></h3><p>DANA</p></div>
+<div class="time-box"><h3 id="hours"></h3><p>SATI</p></div>
+<div class="time-box"><h3 id="minutes"></h3><p>MINUTA</p></div>
+<div class="time-box"><h3 id="seconds"></h3><p>SEKUNDI</p></div>
+</div>
+</div>
+
+<!-- RSVP -->
+<div class="section">
+<h2 class="gold">Potvrdi dolazak</h2>
+<form id="rsvpForm">
+<input type="text" placeholder="Ime i prezime" required>
+<select required>
+<option value="">Dolaziš?</option>
+<option value="Dolazim">Dolazim</option>
+<option value="Ne dolazim">Ne dolazim</option>
+</select>
+<button type="submit">Pošalji</button>
+</form>
+<div id="confirmation">✨ Vidimo se 16. maja! ✨</div>
+</div>
+
+<footer>
+Dress Code: Po vasoj zelji!🩷
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

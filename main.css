@@ -1,0 +1,20 @@
+body{margin:0;font-family:'Montserrat',sans-serif;text-align:center;background:#fff;color:#333;overflow-x:hidden;}
+#intro{position:fixed;width:100%;height:100%;background:#fff0f5;display:flex;justify-content:center;align-items:center;flex-direction:column;cursor:pointer;z-index:9999;}
+#intro h1{font-family:'Playfair Display', serif;color:#e75480;font-size:50px;text-shadow:0 0 20px #ffaec9;animation:pulse 1.8s infinite alternate;}
+@keyframes pulse{from{text-shadow:0 0 15px #ffaec9;}to{text-shadow:0 0 40px #e75480;}}
+#intro p{color:#e75480;font-size:18px;}
+.hero{height:100vh;background: linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)), url('TVOJA-SLIKA.jpg') center/cover no-repeat; display:flex;flex-direction:column;justify-content:center;align-items:center;}
+.hero h1{font-family:'Playfair Display',serif;font-size:80px;color:#e75480;letter-spacing:6px;text-shadow:0 0 10px #ffc0cb;}
+.hero h2{font-size:22px;color:#e75480;}
+.section{padding:70px 15px;}
+.gold{color:#e75480;}
+.countdown-box{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;}
+.time-box{border:2px solid #e75480;padding:15px 20px;border-radius:15px;min-width:90px;background: rgba(255,240,245,0.3);}
+.time-box h3{margin:0;font-size:38px;color:#e75480;}
+form{max-width:380px;margin:auto;display:flex;flex-direction:column;gap:12px;}
+input,select{padding:10px;border-radius:10px;border:1px solid #e75480;font-size:16px;}
+button{padding:10px;border:none;border-radius:20px;background:#e75480;color:white;font-weight:600;cursor:pointer;font-size:16px;}
+#confirmation{margin-top:20px;color:#e75480;font-size:20px;display:none;}
+iframe{border-radius:15px;}
+canvas{position:fixed;top:0;left:0;z-index:0;pointer-events:none;}
+footer{background:#ffe4e6;padding:25px;font-size:15px;}
